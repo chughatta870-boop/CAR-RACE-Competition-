@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Desi Car Race</title>
+<meta name="description" content="Offline car racing competition game. Race 4 rivals and finish first.">
+<meta name="theme-color" content="#14532d">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <header><span id="pos">Position 5/5</span><span id="dist">0 / 2000 m</span><span id="time">0.0 s</span></header>
+  <div id="stage">
+    <canvas id="game" width="360" height="600" aria-label="Race track"></canvas>
+    <section id="menu">
+      <h1>Desi Car Race</h1>
+      <p id="msg">4 rivals, 2000 metres. Pehle number par aayen!</p>
+      <label for="name">Driver name</label>
+      <input id="name" maxlength="12" value="Player">
+      <button id="start">Start race</button>
+      <ol id="board"></ol>
+      <small>M Ijaz · GHS 124/NB</small>
+    </section>
+  </div>
+  <nav>
+    <button id="left" aria-label="Move left">◀</button>
+    <button id="nitro">Nitro</button>
+    <button id="right" aria-label="Move right">▶</button>
+  </nav>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>

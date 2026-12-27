@@ -1,0 +1,15 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{height:100%;background:#14532d;color:#fff;font-family:system-ui,sans-serif;overflow:hidden;overscroll-behavior:none}
+main{height:100%;max-width:480px;margin:auto;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 8px env(safe-area-inset-bottom)}
+header{display:flex;justify-content:space-between;padding:10px 4px;font-weight:700}
+#stage{flex:1;min-height:0;position:relative}
+canvas{width:100%;height:100%;object-fit:contain;display:block}
+#menu{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;gap:10px;padding:20px;overflow:auto;background:#14532df2;text-align:center}
+#menu[hidden]{display:none}
+h1{font-size:2.2rem;font-style:italic;color:#facc15}
+input{font-size:1.1rem;padding:10px;border-radius:8px;border:0;text-align:center;user-select:text}
+button{font-size:1.2rem;font-weight:800;border:0;border-radius:12px;padding:14px 24px;background:#facc15;color:#1c1917;touch-action:none}
+button:focus-visible{outline:3px solid #fff}
+nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:8px 0}
+#nitro{background:#dc2626;color:#fff}
+#board{list-style-position:inside}

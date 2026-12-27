@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "Desi Car Race Competition",
+  "short_name": "Car Race",
+  "description": "Offline car racing competition game. Race 4 rivals over 2000 metres.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#14532d",
+  "theme_color": "#14532d",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["games", "entertainment"],
+  "launch_handler": { "client_mode": "navigate-existing" },
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screen-narrow.png", "sizes": "720x1280", "type": "image/png", "form_factor": "narrow", "label": "Race track" },
+    { "src": "screen-wide.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "Race track wide view" }
+  ],
+  "shortcuts": [
+    { "name": "Start race", "url": "./?action=start", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
